@@ -1,6 +1,8 @@
-<img width="426" height="293" alt="en" src="https://github.com/user-attachments/assets/b4588b5c-8330-4cc2-94e7-702cf85b9c41" />
+<img width="654" height="356" alt="_2026-12-08_171717_297" src="https://github.com/user-attachments/assets/7a31717e-3e1c-47c7-9dda-30219d48c197" />
 
-<img width="426" height="293" alt="cn" src="https://github.com/user-attachments/assets/0c23dcf1-15c9-424b-930c-9d6f44c5648e" />
+
+
+<img width="426" height="293" alt="en" src="https://github.com/user-attachments/assets/b4588b5c-8330-4cc2-94e7-702cf85b9c41" /><img width="426" height="293" alt="cn" src="https://github.com/user-attachments/assets/0c23dcf1-15c9-424b-930c-9d6f44c5648e" />
 
 # 油管跳过广告
 
@@ -242,7 +244,7 @@ runtime\python.exe make_portable.py
 
 
 
-# Skip Ads
+# YouTube Skip Ads
 
 A portable Windows utility that periodically captures the screen, detects the **Skip** button on video ads, clicks it, and immediately restores the mouse to its original position.
 
