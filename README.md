@@ -2,8 +2,6 @@
 
 <img width="426" height="293" alt="cn" src="https://github.com/user-attachments/assets/0c23dcf1-15c9-424b-930c-9d6f44c5648e" />
 
-
-
 # 油管跳过广告
 
 一个 Windows 下使用的绿色小工具：定时截取屏幕，自动识别视频广告上的「跳过」按钮并点击，点击后立刻把鼠标放回原位，不打扰正常操作。
@@ -238,8 +236,9 @@ runtime\python.exe make_portable.py
 
 ## 9. 许可
 
-项目未附带许可证文件。如需开源发布，请自行添加合适的 LICENSE。
+本项目采用 GNU General Public License v3.0（GPL-3.0）开源。
 
+详见项目根目录的 `LICENSE` 文件。
 
 
 
@@ -477,4 +476,7 @@ An `[OK]` result means the bundled runtime is complete.
 
 ## 9. License
 
-No license file is included. Add an appropriate LICENSE before publishing as open source.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+See the `LICENSE` file in the project root for details.
+
