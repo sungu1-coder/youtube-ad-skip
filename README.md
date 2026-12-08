@@ -1,3 +1,9 @@
+<img width="426" height="293" alt="en" src="https://github.com/user-attachments/assets/b4588b5c-8330-4cc2-94e7-702cf85b9c41" />
+
+<img width="426" height="293" alt="cn" src="https://github.com/user-attachments/assets/0c23dcf1-15c9-424b-930c-9d6f44c5648e" />
+
+
+
 # 油管跳过广告
 
 一个 Windows 下使用的绿色小工具：定时截取屏幕，自动识别视频广告上的「跳过」按钮并点击，点击后立刻把鼠标放回原位，不打扰正常操作。
